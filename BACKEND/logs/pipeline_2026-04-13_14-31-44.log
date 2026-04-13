@@ -1,0 +1,29 @@
+2026-04-13 14:31:44,073 | INFO | Config file verified     : C:\After_Demo\DLA V3\BACKEND\config\sapsqlserver_aws_snowflake.cfg
+2026-04-13 14:31:44,074 | INFO | Metadata file verified   : C:\After_Demo\DLA V3\BACKEND\metadata\sapsqlserver_metadata.csv
+2026-04-13 14:31:44,074 | INFO | Starting Full Load Pipeline
+2026-04-13 14:31:44,075 | INFO | Connecting to SAP SQL Server...
+2026-04-13 14:31:44,166 | INFO | Connected to SAP SQL Server.
+2026-04-13 14:31:52,425 | INFO | Connected to Snowflake
+2026-04-13 14:31:52,428 | INFO | Processing table EH6_raw.eh6.BKDF
+2026-04-13 14:31:53,040 | INFO | Skipping extraction (already done)
+2026-04-13 14:31:53,041 | INFO | Skipping upload (already done)
+2026-04-13 14:31:53,041 | INFO | Skipping table creation
+2026-04-13 14:31:53,041 | INFO | Skipping load
+2026-04-13 14:31:53,653 | INFO | Completed table BKDF
+2026-04-13 14:31:56,361 | INFO | Inserted into Snowflake control table: BKDF
+2026-04-13 14:31:56,362 | INFO | Processing table EH6_raw.eh6.BKK02
+2026-04-13 14:31:56,795 | WARNING | [BKK02] Source table has 0 rows — skipping extraction and upload to cloud.
+2026-04-13 14:31:56,806 | INFO | Skipping table creation
+2026-04-13 14:31:56,806 | INFO | Skipping load
+2026-04-13 14:31:57,911 | INFO | Completed table BKK02
+2026-04-13 14:31:58,527 | INFO | Inserted into Snowflake control table: BKK02
+2026-04-13 14:31:58,540 | INFO | Processing table EH6_raw.eh6.BKK40
+2026-04-13 14:31:59,003 | INFO | Skipping extraction (already done)
+2026-04-13 14:31:59,004 | INFO | Skipping upload (already done)
+2026-04-13 14:31:59,005 | INFO | Skipping table creation
+2026-04-13 14:31:59,005 | INFO | Skipping load
+2026-04-13 14:31:59,368 | INFO | Completed table BKK40
+2026-04-13 14:32:00,577 | INFO | Inserted into Snowflake control table: BKK40
+2026-04-13 14:32:00,708 | INFO | Full Load Pipeline Completed Successfully
+2026-04-13 14:32:00,743 | INFO | Source Connection closed successfully
+2026-04-13 14:32:01,464 | INFO | Target Connection closed successfully

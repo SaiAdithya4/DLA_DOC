@@ -1,0 +1,9 @@
+{
+  "sapsqlserver": {
+    "server_name": "",
+    "port": "1433",
+    "user": "",
+    "password": "",
+    "database": ""
+  }
+}

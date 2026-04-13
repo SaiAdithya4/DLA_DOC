@@ -1,0 +1,25 @@
+{
+  "snowflake": {
+    "account": "",
+    "user": "",
+    "password": "",
+    "warehouse": "",
+    "database": "",
+    "stage_schema": ""
+  },
+ 
+  "Databricks": {
+    "server_hostname": "",
+    "http_path": "",
+    "access_token": "",
+    "catalog": "",
+    "managed_location" : "",
+    "stg_database": ""
+  },
+  "BigQuery": {
+    "project": "",
+    "service_account_json": "",
+    "dataset_location": ""
+  }
+
+}
